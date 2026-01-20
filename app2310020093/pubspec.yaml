@@ -1,0 +1,23 @@
+name: app2310020093
+description: Aplikasi Flutter untuk manajemen matakuliah dan jadwal
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.5
+  http: ^0.13.3
+  intl: ^0.18.0
+  pdf: ^3.6.3
+  printing: ^5.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
